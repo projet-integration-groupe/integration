@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Découvrez notre collection de meubles design : canapés, fauteuils, tables, étagères et plus. Filtrez par collection, couleur, catégorie et prix."/>
+  <title>collecte – Collection de Meubles Design</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="container">
+    
+    <!-- Filtres (sidebar) -->
+    <aside class="filters" aria-labelledby="filters-title">
+      <h1 id="filters-title">FILTER BY</h1>
+      
+      <div class="filter-group">
+        <label for="collection">Collection</label>
+        <select id="collection">
+          <option>Toutes</option>
+          <!-- Ajoute options réelles -->
+        </select>
+      </div>
+      
+      <div class="filter-group">
+        <label for="color">Color</label>
+        <select id="color">
+          <option>Toutes</option>
+        </select>
+      </div>
+      
+      <div class="filter-group">
+        <label for="category">Category</label>
+        <select id="category">
+          <option>Toutes</option>
+        </select>
+      </div>
+      
+      <div class="filter-group price-range">
+        <label for="price">Price Range</label>
+        <div class="slider-container">
+          <input type="range" id="price" min="0" max="10000" value="5000" step="100" class="price-slider" aria-valuemin="0" aria-valuemax="10000" aria-valuenow="5000"/>
+          <div class="price-values">
+            <span>$0</span>
+            <span>$10,000+</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Produits -->
+    <section class="products" aria-labelledby="products-title">
+      <h2 id="products-title" class="visually-hidden">Nos Meubles</h2>
+      
+      <div class="products-grid">
+        
+        <article class="product-card">
+          <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1567016432779-5d976d924a56?w=800&auto=format&fit=crop');"></div>
+          <h3>Coombees</h3>
+          <p class="category">LOUNGE</p>
+          <p class="price">$2,600</p>
+          <div class="rating" aria-label="5 étoiles sur 5">★★★★★</div>
+          <button class="cart-btn" aria-label="Ajouter au panier">🛒</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&auto=format&fit=crop');"></div>
+          <h3>Keeve Set</h3>
+          <p class="category">TABLE & CHAIRS</p>
+          <p class="price">$590</p>
+          <div class="rating" aria-label="4.5 étoiles sur 5">★★★★☆</div>
+          <button class="cart-btn" aria-label="Ajouter au panier">🛒</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1592078615290-033ee584e267?w=800&auto=format&fit=crop');"></div>
+          <h3>Nillè</h3>
+          <p class="category">ARMCHAIR</p>
+          <p class="price">$950</p>
+          <div class="rating" aria-label="5 étoiles sur 5">★★★★★</div>
+          <button class="cart-btn" aria-label="Ajouter au panier">🛒</button>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
